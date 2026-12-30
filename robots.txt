@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://https://github.com/bshg663/ASC001/sitemap.xml
